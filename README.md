@@ -1,3 +1,7 @@
+[![make.fun · u-hamsyh-send-x-to-hammsyyh-257cec1c](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c)
+[![rank](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c/gokonk-7/send-x-hammsyyh-20261201/rank.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c/leaderboard)
+[![reward](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c/gokonk-7/send-x-hammsyyh-20261201/reward.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c)
+
 # Send X to @hammsyyh_ — make.fun entry
 
 A short video recommending people follow [@hammsyyh_](https://x.com/hammsyyh_) for
@@ -36,3 +40,7 @@ Run it locally:
     mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Competition: https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
